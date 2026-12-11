@@ -1,0 +1,25 @@
+{
+  "schedule_version": "0.2.0",
+  "status": "frozen",
+  "dataset": "CICIDS2017 Cleaned & Preprocessed (Kaggle: ericanacletoribe)",
+  "source_checksum_sha256": "9885e895f600dde98188a1d6b509fe866317922a44e019fd1895d9ae1ea21a24",
+  "label_mapping_reference": "data/processed/cicids2017_cleaned.audit.json; raw labels retained in label_raw",
+  "families": [
+    "bots",
+    "brute_force",
+    "ddos",
+    "dos",
+    "port_scanning",
+    "web_attacks"
+  ],
+  "development_families": [],
+  "final_test_families": [
+    "bots",
+    "brute_force",
+    "ddos",
+    "dos",
+    "port_scanning",
+    "web_attacks"
+  ],
+  "selection_rule": "All six non-benign labels observed in the prepared input are held out and evaluated one at a time. No attack-family tuning is performed in this first fixed-baseline comparison. Detector settings and equal-weight IF+PCA fusion are fixed in protocol v0.2.0 before running models. Labels are aggregated family categories in the Kaggle derivative, not original fine-grained attack types."
+}

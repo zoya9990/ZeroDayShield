@@ -1,7 +1,4 @@
-# ZeroDayShield v2<p align="center">
-  <img src="zerodayshield-banner.png" width="100%" alt="ZeroDayShield Banner">
-</p>
-
+# ZeroDayShield 
 Reproducible research project for evaluating network anomaly detectors on held-out attack families. A held-out family is a zero-day-style proxy, not evidence of detecting real zero-day attacks.
 
 ## Quick start
